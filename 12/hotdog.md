@@ -103,20 +103,20 @@ This platform requires additional partitions to be flashed for recovery to work 
 ---
 
 1. Download the latest versions of the following files from download page, recovery button.
-    - crDroidAndroid-16.0-YYYYMMDD-v12.X-***dtbo.img***
-    - crDroidAndroid-16.0-YYYYMMDD-v12.X-***vbmeta.img***
+    - ***YYYYMMDD-v12.X-dtbo.img***
+    - ***YYYYMMDD-v12.X-vbmeta.img***
 2. Power off the device, and boot it into bootloader mode:
     - With the device powered off, hold ***Volume Up*** + ***Volume Down*** + ***Power***.
 3. Flash the downloaded image files to your device by typing:
 
 ```
-fastboot flash dtbo crDroidAndroid-16.0-YYYYMMDD-v12.X-dtbo.img
-fastboot flash vbmeta crDroidAndroid-16.0-YYYYMMDD-v12.X-vbmeta.img
+fastboot flash dtbo YYYYMMDD-dtbo.img
+fastboot flash vbmeta YYYYMMDD-vbmeta.img
 ```
 
 ## Installing crDroid Recovery using ***fastboot***
 
-1. Download **crDroid Recovery** (see download page, recovery button). Simply download the latest recovery file, named ***crDroidAndroid-16.0-YYYYMMDD-v12.X-recovery.img***.
+1. Download **crDroid Recovery** (see download page, recovery button). Simply download the latest recovery file, named ***YYYYMMDD-recovery.img***.
 
 **Important**  
 Other recoveries may not work for installation or updates. We strongly recommend to use the one linked above!
@@ -126,7 +126,7 @@ Other recoveries may not work for installation or updates. We strongly recommend
 2. Flash recovery onto your device:
 
 ```
-fastboot flash recovery crDroidAndroid-16.0-YYYYMMDD-v12.X-recovery.img
+fastboot flash recovery YYYYMMDD-recovery.img
 ```
 Now reboot into recovery.
 
