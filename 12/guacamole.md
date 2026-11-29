@@ -2,8 +2,7 @@
 
 * **OOS 12 H.41 firmware is mandatory** (from download page, firmware button)
 * Optional gapps (from download page, gapps button)
-* Optional KernelSU Next 3.3.0 apk (get it on [release page](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.3.0/KernelSU_Next_v3.3.0-spoofed_33214-release.apk) from GitHub)
-
+* Optional KernelSU Next 3.4.2 apk (get it on [release page](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2-spoofed_33355-release.apk) from GitHub)
 
 ### First time installation (clean flash):
 
