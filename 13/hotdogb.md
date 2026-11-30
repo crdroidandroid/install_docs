@@ -2,7 +2,7 @@
 
 [First time installation (clean flash)](#title1)  
 [Update to a newer build of the same crDroid version](#title2)  
-* Optional KernelSU Next 3.4.2 apk (get it on [release page](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2-spoofed_33355-release.apk) from GitHub)  
+Optional KernelSU Next 3.4.2 apk (get it on [release page](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2-spoofed_33355-release.apk) from GitHub)  
 
 ---
 # <a id="title1">First time installation (clean flash):</a>
