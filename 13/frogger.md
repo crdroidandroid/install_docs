@@ -1,20 +1,35 @@
 ### Pre-installation:
 
 * Latest Nothing OS 5.0 firmware on the phone (vendor blobs come from CQ2A.260522.002). Install it first from Nothing's own update or flasher if you are on something older.
-* Bootloader unlocked (`adb reboot bootloader`, then `fastboot flashing unlock`). This wipes the phone.
+* Bootloader unlocked (*adb reboot bootloader*, then *fastboot flashing unlock*). This wipes the phone.
 * The ROM zip and the images (boot, vendor_boot, dtbo, recovery, vbmeta, vbmeta_system, vbmeta_vendor, super_empty) from the release page.
-* Gapps (optional, from the download page, gapps button). Use the official crDroid package, NikGapps crDroid official (nikgapps.com/crdroid-official). It includes the Google Setup Wizard, without it Factory Reset Protection stays active and the phone refuses to set a screen lock.
+* Gapps (optional, from the download page, gapps button).
 
 
 ### First time installation (clean flash):
 
-* Boot to bootloader (`adb reboot bootloader`).
-* Flash the images to both slots, with explicit slot names (do not use `--slot=all`, it fails on this bootloader). After any failed fastboot command run `fastboot reboot bootloader` before continuing.
+* Boot to bootloader
+
+```
+adb reboot bootloader
+```
+* Flash the images to both slots, with explicit slot names (do not use *--slot=all*, it fails on this bootloader). After any failed fastboot command run *fastboot reboot bootloader* before continuing.
 
 ```
 fastboot flash boot_a boot.img
 fastboot flash boot_b boot.img
-for p in vendor_boot dtbo recovery vbmeta vbmeta_system vbmeta_vendor; do for s in a b; do fastboot flash ${p}_$s $p.img; done; done
+fastboot flash vendor_boot_a vendor_boot.img
+fastboot flash vendor_boot_b vendor_boot.img
+fastboot flash dtbo_a dtbo.img
+fastboot flash dtbo_b dtbo.img
+fastboot flash recovery_a recovery.img
+fastboot flash recovery_b recovery.img
+fastboot flash vbmeta_a vbmeta.img
+fastboot flash vbmeta_b vbmeta.img
+fastboot flash vbmeta_system_a vbmeta_system.img
+fastboot flash vbmeta_system_b vbmeta_system.img
+fastboot flash vbmeta_vendor_a vbmeta_vendor.img
+fastboot flash vbmeta_vendor_b vbmeta_vendor.img
 ```
 * Reset the super partition:
 
@@ -27,7 +42,7 @@ fastboot reboot recovery
 * Choose Apply update, Apply from ADB and sideload the ROM:
 
 ```
-adb sideload crDroidAndroid-17.0-<date>-frogger-v13.2.zip
+adb sideload crDroidAndroid-17.0-<date>-frogger-v13.<version>.zip
 ```
 * If you want Gapps, choose Apply from ADB again and sideload NikGapps crDroid official before the first reboot.
 * Reboot to system.
