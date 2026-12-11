@@ -2,7 +2,7 @@
 
 * Latest Nothing OS 5.0 firmware on the phone (vendor blobs come from CQ2A.260522.002). Install it first from Nothing's own update or flasher if you are on something older.
 * Bootloader unlocked (*adb reboot bootloader*, then *fastboot flashing unlock*). This wipes the phone.
-* The ROM zip and the images (boot, vendor_boot, dtbo, recovery, vbmeta, vbmeta_system, vbmeta_vendor, super_empty) from the release page.
+* The ROM zip and *images.zip* (boot, vendor_boot, dtbo, recovery, vbmeta, vbmeta_system, vbmeta_vendor, super_empty) from the build folder on the download page. Unzip *images.zip* on your PC before flashing.
 * Gapps (optional, from the download page, gapps button).
 
 
