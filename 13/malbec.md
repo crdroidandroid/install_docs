@@ -1,17 +1,17 @@
 ## Pre-installation
 
 - An unlocked bootloader is required.
-- The latest Android Platform Tools (`adb` and `fastboot`) are required.
-- Use the recovery and `vendor_boot` images intended for **TB390FU (ROW)**.
+- The latest Android Platform Tools (*adb* and *fastboot*) are required.
+- Use the recovery and *vendor_boot* images intended for **TB390FU (ROW)**.
 - Optional: NikGapps for Android 17 (ARM64).
 
 ## Required files
 
 Download the following files from the official download page:
 
-- `crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip`
-- `recovery.img`
-- `vendor_boot_TB390FU.img`
+- crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip
+- recovery.img
+- vendor_boot_TB390FU.img
 
 Make sure all files are from the same release.
 
@@ -21,22 +21,22 @@ A clean installation is required when upgrading from Android 16 or switching fro
 
 1. Reboot the device into bootloader mode:
 
-   ```bash
-   adb reboot bootloader
-   ```
+```
+adb reboot bootloader
+```
 
-2. **IMPORTANT: Flash the correct `vendor_boot` image for your device variant first, then flash `recovery.img`. Do not change the order.**
+2. **IMPORTANT**: Flash the correct *vendor_boot* image for your device variant first, then flash *recovery.img*. Do not change the order.
 
-   ```bash
-   fastboot flash vendor_boot vendor_boot_TB390FU.img
-   fastboot flash recovery recovery.img
-   ```
+```
+fastboot flash vendor_boot vendor_boot_TB390FU.img
+fastboot flash recovery recovery.img
+```
 
 3. Reboot into recovery:
 
-   ```bash
-   fastboot reboot recovery
-   ```
+```
+fastboot reboot recovery
+```
 
 4. In LineageOS Recovery, select **Factory Reset → Format Data** and confirm the formatting process.
 
@@ -44,15 +44,15 @@ A clean installation is required when upgrading from Android 16 or switching fro
 
 6. Sideload the ROM:
 
-   ```bash
-   adb sideload crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip
-   ```
+```
+adb sideload crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip
+```
 
 7. To install Google Apps (optional), reboot to recovery if prompted, select **Apply Update → Apply from ADB**, and sideload your NikGapps package:
 
-   ```bash
-   adb sideload NikGapps-basic-arm64-17-YYYYMMDD-signed.zip
-   ```
+```
+adb sideload NikGapps-basic-arm64-17-YYYYMMDD-signed.zip
+```
 
 8. Reboot to system.
 
@@ -64,9 +64,9 @@ A clean installation is required when upgrading from Android 16 or switching fro
 2. Select **Apply Update → Apply from ADB**.
 3. Sideload the latest crDroid build:
 
-   ```bash
-   adb sideload crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip
-   ```
+```
+adb sideload crDroidAndroid-17.0-YYYYMMDD-malbec-v13.x.zip
+```
 
 4. If you use GApps, reboot to recovery if necessary and reinstall the same NikGapps package. The ROM update may overwrite GApps files installed previously.
 5. Reboot to system.
@@ -84,5 +84,5 @@ A clean installation is required when upgrading from Android 16 or switching fro
 - These instructions are specifically for **Lenovo TB390FU (ROW)**.
 - Do not use images intended for TB376FC (China).
 - Do not flash firmware separately unless explicitly required by a future release.
-- Always use the recovery and `vendor_boot` images matching your device variant and ROM release.
+- Always use the recovery and *vendor_boot* images matching your device variant and ROM release.
 
