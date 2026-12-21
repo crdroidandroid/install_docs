@@ -4,9 +4,9 @@
 * **Back up your files to another device first.** Unlocking the bootloader and formatting data both erase the phone's internal storage. A clean installation is required when coming from another ROM, an older Android version or the unofficial test-key beta.
 * Unlock the bootloader with [Mi Unlock](https://en.miui.com/unlock/download_en.html) if needed. Keep it unlocked while running crDroid.
 * Install the latest [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on your computer. Use a USB data cable.
-* Download the `surya` ROM from the crDroid download page. Verify its SHA-256 checksum against the published value. The ZIP includes firmware.
-* Copy `recovery.img`, `boot.img`, `dtbo.img`, `vbmeta.img` and `vbmeta_system.img` from the root of that ZIP into your Platform Tools folder. Keep the original ZIP intact. Use all five images from the same build.
-* Put the ROM ZIP in the same folder and rename it to `crdroid.zip`. Google apps are optional. If you want them, download the Android 17 arm64 package linked on the download page and rename it to `gapps.zip`.
+* Download the **surya** ROM from the crDroid download page. Verify its SHA-256 checksum against the published value. The ZIP includes firmware.
+* Copy **recovery.img**, **boot.img**, **dtbo.img**, **vbmeta.img** and **vbmeta_system.img** from the root of that ZIP into your Platform Tools folder. Keep the original ZIP intact. Use all five images from the same build.
+* Put the ROM ZIP in the same folder and rename it to **crdroid.zip**. Google apps are optional. If you want them, download the Android 17 arm64 package linked on the download page and rename it to **gapps.zip**.
 
 ### First time installation (clean flash)
 
@@ -18,7 +18,7 @@ fastboot devices
 fastboot getvar product
 ```
 
-* Check that the phone is listed and that the product is `surya`. Stop if either check fails.
+* Check that the phone is listed and that the product is **surya**. Stop if either check fails.
 * Run these commands one at a time. Wait for `OKAY` after each command. Stop if any command fails.
 
 ```
