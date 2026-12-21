@@ -6,7 +6,7 @@
 * Unlock the bootloader with [Mi Unlock](https://en.miui.com/unlock/download_en.html) if needed. Keep it unlocked while running crDroid.
 * Install the latest [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on your computer. Use a USB data cable.
 * Download the **surya** ROM from the crDroid download page and verify its SHA-256 checksum against the published value. Keep the ZIP intact.
-* Copy **recovery.img** from the root of the ROM ZIP into your Platform Tools folder. The ZIP already contains **boot.img**, **dtbo.img**, **vbmeta.img**, **vbmeta_system.img** and the firmware images, and the installer writes them automatically. Only **recovery.img** needs to be flashed manually with fastboot.
+* Copy **recovery.img** from the root of the ROM ZIP into your Platform Tools folder. The ZIP also contains **boot.img**, **dtbo.img**, **vbmeta.img**, **vbmeta_system.img** and the firmware images, and the installer writes them automatically. You can optionally copy **boot.img**, **dtbo.img**, **vbmeta.img** and **vbmeta_system.img** too and flash them beforehand (see below).
 * Put the ROM ZIP in the same folder and rename it to **crdroid.zip**. Google apps are optional. If you want them, download the Android 17 arm64 package linked on the download page and rename it to **gapps.zip**.
 
 ### First time installation (clean flash)
@@ -27,6 +27,16 @@ fastboot flash recovery recovery.img
 ```
 
 * Wait for `OKAY` and stop if the command fails.
+* **Optional:** flash the other boot and verification images from the same ROM ZIP:
+
+```
+fastboot flash boot boot.img
+fastboot flash dtbo dtbo.img
+fastboot flash vbmeta vbmeta.img
+fastboot flash vbmeta_system vbmeta_system.img
+```
+
+* Flashing these four images manually is not required, because the ROM installer writes them during sideload. It is useful when coming from another ROM or modified boot/verification images, to ensure the phone starts the installation with the exact same-build images already in place, or to repair those partitions without reinstalling the ROM. Always use the images from the same ROM ZIP and stop if any command fails.
 * Boot directly into crDroid recovery. Do not boot the previous system first, because it may overwrite the recovery you just installed.
   - Power off the phone, then hold **Volume Up + Power** until the POCO or MI logo appears, then release.
   - Verify that crDroid recovery opens.
