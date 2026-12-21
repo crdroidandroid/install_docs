@@ -5,8 +5,9 @@
 * **Back up your files to another device first.** Unlocking the bootloader and formatting data both erase the phone's internal storage. A clean installation is required when coming from another ROM, an older Android version or the unofficial test-key beta.
 * Unlock the bootloader with [Mi Unlock](https://en.miui.com/unlock/download_en.html) if needed. Keep it unlocked while running crDroid.
 * Install the latest [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on your computer. Use a USB data cable.
-* Download the **surya** ROM from the crDroid download page and verify its SHA-256 checksum against the published value. Keep the ZIP intact.
+* Download the **surya** ROM from the crDroid download page (the filename includes the build date) and verify its SHA-256 checksum against the published value. Keep the ZIP intact.
 * Copy **recovery.img** from the root of the ROM ZIP into your Platform Tools folder. The ZIP also contains **boot.img**, **dtbo.img**, **vbmeta.img**, **vbmeta_system.img** and the firmware images, and the installer writes them automatically. You can optionally copy **boot.img**, **dtbo.img**, **vbmeta.img** and **vbmeta_system.img** too and flash them beforehand (see below).
+* If you downloaded **recovery.img** separately from the download page and its filename has a date prefix (for example **20261217-recovery.img**), rename it to **recovery.img** or use that exact filename in the fastboot command.
 * Put the ROM ZIP in the same folder and rename it to **crdroid.zip**. Google apps are optional. If you want them, download the Android 17 arm64 package linked on the download page and rename it to **gapps.zip**.
 
 ### First time installation (clean flash)
@@ -26,7 +27,7 @@ fastboot getvar product
 fastboot flash recovery recovery.img
 ```
 
-* Wait for `OKAY` and stop if the command fails.
+* Wait for `OKAY` and stop if the command fails. If you did not rename a dated recovery image, use its exact filename in the command above.
 * **Optional:** flash the other boot and verification images from the same ROM ZIP:
 
 ```
