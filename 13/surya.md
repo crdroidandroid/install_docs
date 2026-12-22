@@ -27,7 +27,7 @@ fastboot getvar product
 fastboot flash recovery recovery.img
 ```
 
-* Wait for `OKAY` and stop if the command fails. If you did not rename a dated recovery image, use its exact filename in the command above.
+* Wait for **OKAY** and stop if the command fails. If you did not rename a dated recovery image, use its exact filename in the command above.
 * **Optional:** flash the other boot and verification images from the same ROM ZIP:
 
 ```
