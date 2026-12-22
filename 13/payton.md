@@ -2,9 +2,9 @@
 
 * Make sure your bootloader is unlocked.
 * Make sure your device is running the latest Motorola stock firmware for your region.
-* Stock firmware for payton is available on [Lolinet](https://mirrors-obs-2.lolinet.com/firmware/lenomola/2017/payton/official/). Choose the package matching your device's region and software channel.
+* Stock firmware for payton is available on download page, firmware button. Choose the package matching your device's region and software channel.
 * Download the crDroid 13 (Android 17) build for your device (referred to as **crdroid.zip**).
-* Download the crDroid boot image, which carries the crDroid recovery (referred to as **boot.img**), from [crDroid sourceforge](https://sourceforge.net/projects/crdroid/files/payton/13.x/recovery/).
+* Download the crDroid boot image, which carries the crDroid recovery (referred to as **boot.img**), from the download page.
 * Optionally, download compatible Android 17 GApps. crDroid is vanilla.
 * Make sure ADB and Fastboot (Android Platform Tools) are installed on your computer.
 * Back up your important files before proceeding.
