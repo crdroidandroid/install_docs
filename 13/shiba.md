@@ -2,8 +2,8 @@
 
 * Make sure you are on the latest stable Android 17 firmware. Use [Android Flash Tool](https://flash.android.com/) to install if not on it
 * Necessary files to install crDroid (from download page, select "Download older versions")
-* Gapps ([my 306Gapps variants](https://sourceforge.net/projects/ionut-306gapps/files/) optimized for the devices or you can create one for yourself from [306Gapps](https://github.com/306gapps/306gapps))
-* The ROM is coming with blu_spark kernel, install blu_spark KSU mod to activate root: [blu_spark KSU mod](https://github.com/engstk/KernelSU/releases)
+* Gapps ([my NikGapps Elite variants](https://sourceforge.net/projects/nikgapps-elite-ionut/files) optimized for the devices or official [NikGapps](https://nikgapps.com/))
+* The ROM is coming with blu_spark kernel, install KernelSU-Next to activate root: [KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next/releases)
 
 ### First time installation (clean flash):
 
@@ -12,10 +12,11 @@
 * Flash crDroid Recovery with command:
 
 ```
-fastboot flash vendor_boot boot.img
-fastboot flash vendor_boot dtbo.img
+fastboot flash boot boot.img
+fastboot flash dtbo dtbo.img
+fastboot flash init_boot init_boot.img
 fastboot flash vendor_boot vendor_boot.img
-fastboot flash vendor_boot vendor_kernel_boot.img
+fastboot flash vendor_kernel_boot vendor_kernel_boot.img
 ```
 * fastboot will flash recovery to active slot
 * With volume buttons, go to Recovery Mode
