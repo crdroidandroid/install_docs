@@ -8,7 +8,7 @@
 
 ### First time installation (clean flash):
 
-* Go to bootloader (`adb reboot bootloader`, or hold volume down + power while the tablet is off)
+* Go to bootloader (**adb reboot bootloader**, or hold volume down + power while the tablet is off)
 * Then flash the images:
 
 ```
