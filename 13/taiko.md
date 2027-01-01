@@ -19,7 +19,7 @@ fastboot flash vbmeta vbmeta.img
 fastboot flash vbmeta_system vbmeta_system.img
 fastboot flash vbmeta_vendor vbmeta_vendor.img
 ```
-* After that reboot to recovery (`fastboot reboot recovery`, or hold volume up + power while the tablet is off)
+* After that reboot to recovery (**fastboot reboot recovery**, or hold volume up + power while the tablet is off)
 * Format your data (Factory reset -> Format data). Do this **before** installing the rom, formatting between the installation and the first boot can leave you without a bootable system
 * Go to Apply update -> Apply from ADB and sideload the rom
 
